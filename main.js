@@ -83,7 +83,7 @@ let selected=null,inGalaxy=false;
 const moons=createMoons(scene,planets),galaxy=createGalaxy();updateMoons(moons,0);
 enhance(scene,planets,moons,uniforms);
 const controls=createControls(camera,canvas);
-const select=createUI(planets,moons,controls,p=>{selected=p;halo.visible=!!p;if(p)halo.scale.setScalar(p.size*(p.name==='Saturn'?2.55:1.45))},on=>{inGalaxy=on;renderPass.scene=on?galaxy.scene:scene;bloom.enabled=!on});
+const select=createUI(planets,moons,controls,p=>{selected=p;halo.visible=!!p;if(p)halo.scale.setScalar(p.size*(p.name==='Saturn'?2.55:1.45))},on=>{inGalaxy=on;if(on)galaxy.show();renderPass.scene=on?galaxy.scene:scene;bloom.enabled=!on});
 
 const composer=new EffectComposer(renderer);
 const renderPass=new RenderPass(scene,camera);composer.addPass(renderPass);

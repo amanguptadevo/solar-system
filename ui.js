@@ -1,13 +1,13 @@
 import {sim,resetSim} from './animations.js';
 import {COUNTS} from './moons.js';
-import {GALAXY_INFO} from './galaxy.js';
+import {galaxyPanel} from './galaxy.js';
 const $=id=>document.getElementById(id);
 
 export function createUI(planets,moons,controls,onSelect,onGalaxy){
  let galaxy=false;
  function showGalaxy(on){
   galaxy=on;onGalaxy(on);list.hidden=on;$('galaxy').classList.toggle('on',on);
-  if(on){onSelect(null);info.hidden=false;info.innerHTML=GALAXY_INFO;controls.view([0,120,150],[0,0,0])}
+  if(on){onSelect(null);info.hidden=false;galaxyPanel(info);controls.view([0,115,130],[0,0,0])}
  }
  const info=$('info'),list=$('list');
  function select(p){
