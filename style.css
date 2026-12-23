@@ -1,0 +1,25 @@
+*{box-sizing:border-box;margin:0}
+body{overflow:hidden;background:#03040a;color:#fff;font:14px/1.5 "Space Grotesk",system-ui,sans-serif}
+canvas#scene{position:fixed;inset:0;width:100%;height:100%;touch-action:none}
+.glass{background:rgba(16,20,44,.55);border:1px solid rgba(140,150,255,.2);backdrop-filter:blur(12px);border-radius:14px;color:#fff}
+[hidden]{display:none!important}
+button{font:inherit;color:#fff;background:none;border:1px solid transparent;border-radius:8px;padding:6px 10px;cursor:pointer;transition:.2s}
+button:hover,button.on{background:rgba(120,110,255,.25);border-color:#7c83ff}
+button:focus-visible{outline:2px solid #6fc3ff}
+header{position:fixed;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:center;padding:6px 16px}
+header strong{font-size:18px}
+#list{position:fixed;left:12px;top:76px;display:flex;flex-direction:column;padding:6px}
+#list button{text-align:left}
+#list i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px}
+#info{position:fixed;right:12px;top:76px;width:270px;max-height:calc(100% - 160px);overflow:auto;padding:18px}
+#info h2{font-size:28px}
+#info dl{margin:12px 0}#info dt{color:#aab0e8}#info dd{margin-bottom:8px;font-size:16px}
+#info button{margin-top:12px;border-color:#7c83ff}
+footer{position:fixed;bottom:calc(12px + env(safe-area-inset-bottom));left:50%;translate:-50%;display:flex;align-items:center;gap:4px;padding:6px;white-space:nowrap;max-width:calc(100% - 24px);overflow-x:auto}
+output{min-width:44px;text-align:center}
+dialog{margin:auto;padding:22px;max-width:360px;background:#11152e}
+@media(max-width:700px){
+header strong{font-size:14px}header nav button{padding:4px 6px;font-size:12px}
+#list{top:auto;bottom:70px;right:12px;flex-direction:row;overflow-x:auto;white-space:nowrap}
+#info{top:auto;bottom:122px;left:12px;width:auto;max-height:36%}
+}

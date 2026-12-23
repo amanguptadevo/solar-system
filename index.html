@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Solar System</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<canvas id="scene" aria-label="3D solar system. Drag to rotate, scroll to zoom, click a planet."></canvas>
+<header class="glass"><strong>Solar System</strong>
+<nav><button id="explore">Explore</button><button id="planetsBtn">Planets</button><button id="galaxy">Galaxy</button><button id="aboutBtn">About</button><button id="full">Fullscreen</button></nav></header>
+<aside id="list" class="glass"></aside>
+<aside id="info" class="glass" hidden></aside>
+<footer class="glass">
+<button id="play">Pause</button><button id="slower">Slower</button><output id="speed">1×</output><button id="faster">Faster</button>
+<button id="reset">Reset simulation</button><button id="home">Reset camera</button><button id="zin" aria-label="Zoom in">＋</button><button id="zout" aria-label="Zoom out">－</button></footer>
+<dialog id="about" class="glass"><h2>About</h2><p>An illustrative model. Sizes, distances and speeds are compressed so every planet stays visible. The figures in the panel are approximate real values.</p><p>Planet textures: Solar System Scope, CC BY 4.0. Star data: HYG Database, CC BY-SA 4.0.</p><form method="dialog"><button>Close</button></form></dialog>
+<script type="module" src="main.js"></script>
+</body>
+</html>
